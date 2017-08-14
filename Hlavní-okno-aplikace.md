@@ -1,3 +1,5 @@
+[[https://github.com/stechy1/drd/blob/master/screenshots/main_screen.png|alt=Hlavní okno aplikace]]
+
 Z tohoto okna se ovládá celá aplikace. V horní části se nachází menu aplikace.
 
 Strom menu je vidět níže
@@ -36,5 +38,3 @@ Hlavní část je rozdělena na dvě poloviny. V horní polovině se zobrazují 
 V dolní polovině jsou veškeré důležité informace o hrdinovi, jako je jeho jméno, rasa, povolání, zaměření, přesvědčení a obnos který má hrdina aktuálně u sebe. Dále jsou zde vypsány důležité vlastnosti: síla, obratnost, odolnost, inteligence a charisma.
 
 Vespodu okna je přepínač záložek. Výše zmíněný popis se týká záložky **Hlavní**. V záložce inventář se ukrývá inventář postavy s předměty, které má postava u sebe.
-
-[[https://github.com/stechy1/drd/blob/master/screenshots/main_screen.png|alt=Hlavní okno aplikace]]
