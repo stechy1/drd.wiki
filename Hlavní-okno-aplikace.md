@@ -4,7 +4,7 @@ Z tohoto okna se ovládá celá aplikace. V horní části se nachází menu apl
 
 Strom menu je vidět níže
  - Soubor - zde se nachází základní věci pro práci s deníkem
-   - Nový hrdina - zobrazí průvodce pro vytvoření nového hrdiny
+   - [[Nový hrdina|Vytvoření-nového-hrdiny]] - zobrazí průvodce pro vytvoření nového hrdiny
    - Načíst hrdinu - zobrazí dialog pro výběr hrdiny
    - Exportovat hrdinu - exportuje hrdinu do souboru (není implementováno)
    - Importovat hrdinu - importuje hrdinu do aplikace (není implementováno)
@@ -23,7 +23,7 @@ Strom menu je vidět níže
    - Nápověda - zobrazí Wiki stránky projektu zde na GitHubu
 
 Pod menu se nachází nástrojová lišta s nejčastěji používanými tlačítky, jsou to:
- - Nový hrdina
+ - [[Nový hrdina|Vytvoření-nového-hrdiny]]
  - Otevřít hrdinu
  - Zavřít hrdinu
  - [[Hod kostkou|Hod-kostkou]]
