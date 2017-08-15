@@ -15,7 +15,7 @@ Strom menu je vidět níže
    - [[Hod kostkou|Hod-kostkou]] - zobrazí dialog pro hod kostkou
    - [[Peníze|Správa-peněz-a-zkušenosti]] - zobrazí dialog pro správu peněz a zkušeností
    - Bestiář - zobrazí bestiář s nestvůrami, proti kterým může hrdina bojovat
-   - Obchod - zobrazí obchod s předměty, které může hrdina použít
+   - [[Obchod|Obchod]] - zobrazí obchod s předměty, které může hrdina použít
    - Souboj - zobrazí okno pro souboj mezi hrdinou a vybranou nestvůrou
  - Nápověda - nápověda aplikace
    - O aplikaci - zobrazí informace o aplikaci
@@ -28,7 +28,7 @@ Pod menu se nachází nástrojová lišta s nejčastěji používanými tlačít
  - Zavřít hrdinu
  - [[Hod kostkou|Hod-kostkou]]
  - Bestiář
- - Obchod
+ - [[Obchod|Obchod]]
 
 Hlavní část je rozdělena na dvě poloviny. V horní polovině se zobrazují tři důležité údaje:
  - Počet životů
