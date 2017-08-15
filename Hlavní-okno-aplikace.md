@@ -12,7 +12,7 @@ Strom menu je vidět níže
    - Přihlásit/odhlásit - pro přihlášení zobrazí přihlašovací dialog
    - Ukončit program - ukončí celou aplikaci
  - Nástroje - užitečné nástroje pro správu hrdiny, předmětů a bestiáře
-   - Hod kostkou - zobrazí dialog pro hod kostkou
+   - [[Hod kostkou|Hod-kostkou]] - zobrazí dialog pro hod kostkou
    - Peníze - zobrazí dialog pro správu peněz a zkušeností
    - Bestiář - zobrazí bestiář s nestvůrami, proti kterým může hrdina bojovat
    - Obchod - zobrazí obchod s předměty, které může hrdina použít
@@ -26,7 +26,7 @@ Pod menu se nachází nástrojová lišta s nejčastěji používanými tlačít
  - Nový hrdina
  - Otevřít hrdinu
  - Zavřít hrdinu
- - Hod kostkou
+ - [[Hod kostkou|Hod-kostkou]]
  - Bestiář
  - Obchod
 
