@@ -1,4 +1,4 @@
-[[https://github.com/stechy1/drd/blob/master/screenshots/main_screen.png|alt=Hlavní okno aplikace]]
+[[https://github.com/stechy1/drd/blob/master/screenshots/login.png|alt=Přihlášení uživatele]]
 
 Před přihlášením se ujistěte, že máte [[aktivovaný přístup k online databázi|Nastavení]].
 Pokud ještě nemáte vytvořený účet, tak se nejdříve [[zaregistrujte|Registrace]].
