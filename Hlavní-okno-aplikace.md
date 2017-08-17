@@ -16,7 +16,7 @@ Strom menu je vidět níže
    - [[Peníze|Správa-peněz-a-zkušenosti]] - zobrazí dialog pro správu peněz a zkušeností
    - Bestiář - zobrazí bestiář s nestvůrami, proti kterým může hrdina bojovat
    - [[Obchod|Obchod]] - zobrazí obchod s předměty, které může hrdina použít
-   - Souboj - zobrazí okno pro souboj mezi hrdinou a vybranou nestvůrou
+   - [[Souboj|Souboj]] - zobrazí okno pro souboj mezi hrdinou a vybranou nestvůrou
    - [[Nastavení|Nastavení]] - zobrazí nastavení aplikace
  - Nápověda - nápověda aplikace
    - O aplikaci - zobrazí informace o aplikaci
