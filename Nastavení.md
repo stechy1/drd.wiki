@@ -1,6 +1,8 @@
 [[https://github.com/stechy1/drd/blob/master/screenshots/settings.png|alt=Nastavení aplikace]]
 
 Jako každá jiná aplikace, ani tato se neobejde bez nastavení.
+Do nastavení se dostanete z hlavního okna přes Nástroje -> Nastavení.
+
 V současné době lze v nastavení pouze zapínat/vypínat online databázi. 
 
 Po prvním spuštění aplikace je online databáze deaktivovaná, takže je potřeba ji aktivovat. 
