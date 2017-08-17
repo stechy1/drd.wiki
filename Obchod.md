@@ -34,4 +34,4 @@ Tím se zpřístupní editace předmětů v _lokální databázi_
 
 Po kliknutí na _přidat předmět_ nebo _editovat předmět_ se zobrazí dialogové okno s editačními poli specifickými pro konkrétní předmět. Obvykle je polí více, než je sloupečků v tabulce.
 
-Pro editaci předmětů v online databázi je třeba, aby se uživatel nejdříve přihlásil.
+Pro editaci předmětů v online databázi je třeba, aby se uživatel nejdříve [[přihlásil|Přihlášení-uživatele]].
