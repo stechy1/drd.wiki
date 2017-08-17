@@ -9,7 +9,7 @@ Strom menu je vidět níže
    - Exportovat hrdinu - exportuje hrdinu do souboru (není implementováno)
    - Importovat hrdinu - importuje hrdinu do aplikace (není implementováno)
    - Zavřít hrdinu - zavře hrdinu
-   - Přihlásit/odhlásit - pro přihlášení zobrazí přihlašovací dialog
+   - [[Přihlásit/odhlásit|Přihlášení-uživatele]] - pro přihlášení zobrazí přihlašovací dialog
    - Ukončit program - ukončí celou aplikaci
  - Nástroje - užitečné nástroje pro správu hrdiny, předmětů a bestiáře
    - [[Hod kostkou|Hod-kostkou]] - zobrazí dialog pro hod kostkou
@@ -17,6 +17,7 @@ Strom menu je vidět níže
    - Bestiář - zobrazí bestiář s nestvůrami, proti kterým může hrdina bojovat
    - [[Obchod|Obchod]] - zobrazí obchod s předměty, které může hrdina použít
    - Souboj - zobrazí okno pro souboj mezi hrdinou a vybranou nestvůrou
+   - [[Nastavení|Nastavení]] - zobrazí nastavení aplikace
  - Nápověda - nápověda aplikace
    - O aplikaci - zobrazí informace o aplikaci
    - Změny v programu - zobrazí informace o změnách mezi různými verzemi v programu
