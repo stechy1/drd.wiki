@@ -14,7 +14,7 @@ Strom menu je vidět níže
  - Nástroje - užitečné nástroje pro správu hrdiny, předmětů a bestiáře
    - [[Hod kostkou|Hod-kostkou]] - zobrazí dialog pro hod kostkou
    - [[Peníze|Správa-peněz-a-zkušenosti]] - zobrazí dialog pro správu peněz a zkušeností
-   - Bestiář - zobrazí bestiář s nestvůrami, proti kterým může hrdina bojovat
+   - [[Bestiář|Bestiář]] - zobrazí bestiář s nestvůrami, proti kterým může hrdina bojovat
    - [[Obchod|Obchod]] - zobrazí obchod s předměty, které může hrdina použít
    - [[Souboj|Souboj]] - zobrazí okno pro souboj mezi hrdinou a vybranou nestvůrou
    - [[Nastavení|Nastavení]] - zobrazí nastavení aplikace
@@ -28,7 +28,7 @@ Pod menu se nachází nástrojová lišta s nejčastěji používanými tlačít
  - Otevřít hrdinu
  - Zavřít hrdinu
  - [[Hod kostkou|Hod-kostkou]]
- - Bestiář
+ - [[Bestiář|Bestiář]]
  - [[Obchod|Obchod]]
 
 Hlavní část je rozdělena na dvě poloviny. V horní polovině se zobrazují tři důležité údaje:
