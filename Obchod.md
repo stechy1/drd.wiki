@@ -23,7 +23,15 @@ Obchod slouží také jako správce předmětů. V pravé části okna jsou tla�
  - přidat předmět
  - odebrat předmět z lokální databáze
  - editovat předmět v lokální databázi
+ - nahrát předmět do online databáze
+ - stáhnout předmět z online databáze
+ - odebrat předmět z online databáze
  - synchronizovat předměty - stáhne veškeré předměty, které uživatel nahrál z online databáze do lokální; stáhne pouze ty, které ještě uloženy nejsou
  - přepínač mezi offline a online databází předmětů
 
+Pro aktivování tlačítek je třeba nejdříve přejít do *editačního módu* pomocí přepínače v dolní části obrazovky.
+Tím se zpřístupní editace předmětů v _lokální databázi_
+
 Po kliknutí na _přidat předmět_ nebo _editovat předmět_ se zobrazí dialogové okno s editačními poli specifickými pro konkrétní předmět. Obvykle je polí více, než je sloupečků v tabulce.
+
+Pro editaci předmětů v online databázi je třeba, aby se uživatel nejdříve přihlásil.
