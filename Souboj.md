@@ -1,4 +1,4 @@
-[[https://github.com/stechy1/drd/blob/master/screenshots/fight.png|alt=Souboj]]
+[[https://github.com/stechy1/drd/blob/master/screenshots/fight_1.png|alt=Souboj]]
 
 Pokud se postava střetne s nestvůrou, tak obvykle budou spolu bojovat. Pro souboj je tu samostatné okno.
 
