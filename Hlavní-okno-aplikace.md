@@ -17,6 +17,8 @@ Strom menu je vidět níže
    - [[Bestiář|Bestiář]] - zobrazí bestiář s nestvůrami, proti kterým může hrdina bojovat
    - [[Obchod|Obchod]] - zobrazí obchod s předměty, které může hrdina použít
    - [[Souboj|Souboj]] - zobrazí okno pro souboj mezi hrdinou a vybranou nestvůrou
+   - [[Kolekce|Kolekce]] - zobrazí okno s kolekcemi předmětů, nestvůr a kouzel
+   - [[Kniha kouzel|Kniha-kouzel]] - zobrazí okno s dostupnými kouzly, na které může hrdina narazit
    - [[Nastavení|Nastavení]] - zobrazí nastavení aplikace
  - Nápověda - nápověda aplikace
    - O aplikaci - zobrazí informace o aplikaci
