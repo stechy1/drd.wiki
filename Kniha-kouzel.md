@@ -16,7 +16,12 @@ Pro správu kouzel slouží postranní lišta vpravo s tlačítky:
  - nahrát nestvůru na server
  - stáhnout nestvůru ze serveru
  - odebrat nestvůru ze serveru
+ - zvýraznit kouzla, které mají rozdílné hodnoty oproti online databázi
  - synchronizovat předměty - stáhne veškeré nestvůry, které uživatel nahrál ze serveru do lokální databáze; stáhne pouze ty, které ještě uloženy nejsou
  - přepínač mezi lokálními a veřejnými kouzly
 
 Pro editaci záznamů na serveru je třeba, aby se uživatel nejdříve [[přihlásil|Přihlášení uživatele]].
+
+Kouzla, která obsahují rozdílné hodnoty oproti online databázi se po stisknutí příslušného tlačítka zvýrazní. Dále se změní funkce tlačítek **download/upload**. 
+ - download - stáhne změny z databze a uloží je. 
+ - upload - nahraje změny do online databáze.
