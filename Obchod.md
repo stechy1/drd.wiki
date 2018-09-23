@@ -26,7 +26,7 @@ Obchod slouží také jako správce předmětů. V pravé části okna jsou tla�
  - nahrát předmět do online databáze
  - stáhnout předmět z online databáze
  - odebrat předmět z online databáze
- - zobrazit předměty, které mají rozdílné hodnoty oproti online databázi
+ - zvýraznit předměty, které mají rozdílné hodnoty oproti online databázi
  - synchronizovat předměty - stáhne veškeré předměty, které uživatel nahrál z online databáze do lokální; stáhne pouze ty, které ještě uloženy nejsou
  - přepínač mezi offline a online databází předmětů
 
